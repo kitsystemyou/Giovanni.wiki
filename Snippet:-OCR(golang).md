@@ -1,6 +1,6 @@
 Need: env value of `GOOGLE_APPLICATION_CREDENTIALS`
 
-```
+```go
 package main
 
 import (
