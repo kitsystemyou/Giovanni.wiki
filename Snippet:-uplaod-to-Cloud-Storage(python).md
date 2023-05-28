@@ -1,3 +1,5 @@
+Need: env value of `GOOGLE_APPLICATION_CREDENTIALS`
+
 ```py
 from google.cloud import storage
 
