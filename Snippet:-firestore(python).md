@@ -1,6 +1,6 @@
 Need: env value of `GOOGLE_APPLICATION_CREDENTIALS`
 
-```
+```python
 from google.cloud import firestore
 
 db = firestore.Client(project='{projectID}')
