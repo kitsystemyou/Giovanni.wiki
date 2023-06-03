@@ -28,7 +28,7 @@ print("Done")
 ```
 
 
-Eventually 504 error occured
+Eventually 504 error occurred
 ```
 ERROR:    Exception in ASGI application
 Traceback (most recent call last):
