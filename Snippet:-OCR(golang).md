@@ -50,3 +50,15 @@ func main() {
 	}
 }
 ```
+
+
+If GCF, use this trigger
+```json
+{
+    "bucket": "giovanni-storage",
+    "name": "test.jpeg",
+    "metageneration": "some-metageneration",
+    "timeCreated": "0",
+    "updated": "0"
+}
+```
